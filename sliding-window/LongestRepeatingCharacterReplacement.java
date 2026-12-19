@@ -4,7 +4,7 @@
 // Time: O(n)  Space: O(1) (26-letter count array)
 
 
-class LongestRepeatingCharacterReplacement. {
+class LongestRepeatingCharacterReplacement {
     public int characterReplacement(String s, int k) {
         int maxLen=0;
         int hash[]=new int[26];
