@@ -13,7 +13,7 @@ Daily practice of Data Structures and Algorithms problems solved in Java.
 | 33 | Search in Rotated Sorted Array | Medium | Array / Binary Search | Modified Binary Search | [Java](./binary-search/SearchInRotatedSortedArray.java) |
 | 343 | Integer Break | Medium | Dynamic Programming | Recursion + Memoization | [Java](./dynamic-programming/IntegerBreak.java) |
 | 290 | Word Pattern | Easy | HashMap / String | One-to-One Mapping | [Java](./hashing/WordPattern.java) |
-| 890 | Find and Replace Pattern | Medium | HashMap / String | One-to-One Mapping | [Java](./hashing/FindAndReplacePattern.java) |
+| 890 | Find and Replace Pattern | Medium | HashMap / String | One-to-One Mapping | [Java](./hashing/890_FindAndReplacePattern.java) |
 | 205 | Isomorphic Strings | Easy | HashMap / String | One-to-One Mapping | [Java](./hashing/IsomorphicStrings.java) |
 | 219 | Contains Duplicate II | Easy | HashSet / Array | Fixed-Size Sliding Window | [Java](./sliding-window/ContainsDuplicateII.java) |
 | 2260 | Minimum Consecutive Cards to Pick Up | Medium | Hashing | Last Seen Index | [Java](./hashing/MinimumConsecutiveCardsToPickUp.java) |
@@ -67,19 +67,19 @@ Daily practice of Data Structures and Algorithms problems solved in Java.
 | 21 | Merge Two Sorted Lists | Easy | Linked List | Two Pointers + Dummy Node | [Java](./linked-list/MergeTwoSortedLists.java) |
 | 2181 | Merge Nodes in Between Zeros | Medium | Linked List | Running Sum + In-place Node Reuse | [Java](./linked-list/MergeNodesInBetweenZeros.java) |
 | 19 | Remove Nth Node From End of List | Medium | Linked List | Two Pointers with Fixed Gap | [Java](./linked-list/RemoveNthNodeFromEndOfList.java) |
-| 171 | Excel Sheet Column Number | Easy | String | Base-26 Conversion | [Java](./string/ExcelSheetColumnNumber.java) |
-| 125 | Valid Palindrome | Easy | String | Two Pointers | [Java](./string/ValidPalindrome.java) |
+| 171 | Excel Sheet Column Number | Easy | String | Base-26 Conversion | [Java](./strings/ExcelSheetColumnNumber.java) |
+| 125 | Valid Palindrome | Easy | String | Two Pointers | [Java](./strings/ValidPalindrome.java) |
 | 3 | Longest Substring Without Repeating Characters | Medium | String / Sliding Window | Sliding Window with HashMap (Last Seen Index) | [Java](./strings/LongestSubstringWithoutRepeatingCharacters.java) |
-| 438 | Find All Anagrams in a String | Medium | String | Sliding Window with HashMap | [Java](./string/FindAllAnagramsInAString.java) |
+| 438 | Find All Anagrams in a String | Medium | String | Sliding Window with HashMap | [Java](./strings/FindAllAnagramsInAString.java) |
 | 26 | Remove Duplicates from Sorted Array | Easy | Array / Two Pointers | Read/Write Pointers + In-place Deduplication | [Java](./arrays/RemoveDuplicatesFromSortedArray.java) |
 | 268 | Missing Number | Easy | Array / Bit Manipulation | XOR of Range and Array Elements | [Java](./arrays/MissingNumber.java) |
-| 53 | Maximum Subarray | Medium | Array / Dynamic Programming | Kadane's Algorithm | [Java](./arrays/MaximumSubarray.java) |
+| 53 | Maximum Subarray | Medium | Array / Dynamic Programming | Kadane's Algorithm | [Java](./MaximumSubarray.java) |
 | 9 | Palindrome Number | Easy | Math | Reverse Digits + Compare with Original | [Java](./math/PalindromeNumber.java) |
-| 242 | Valid Anagram | Easy | String | Character Frequency Array | [Java](./string/ValidAnagram.java) |
-| 387 | First Unique Character in a String | Easy | String | Character Frequency Array | [Java](./string/FirstUniqueCharacterInAString.java) |
+| 242 | Valid Anagram | Easy | String | Character Frequency Array | [Java]./strings/ValidAnagram.java) |
+| 387 | First Unique Character in a String | Easy | String | Character Frequency Array | [Java](./strings/FirstUniqueCharacterInAString.java) |
 | 20 | Valid Parentheses | Easy | Stack / String | Stack-based Bracket Matching | [Java](./stack/ValidParentheses.java) |
 | 232 | Implement Queue using Stacks | Easy | Stack / Queue | Two Stacks + Lazy Transfer | [Java](./stack/ImplementQueueUsingStacks.java) |
-| — | Find Remainder of Large Number | Easy | String / Modular Arithmetic | Digit-by-Digit Modulo | [Java](./string/FindRemainderOfLargeNumber.java) |
+| — | Find Remainder of Large Number | Easy | String / Modular Arithmetic | Digit-by-Digit Modulo | [Java](./strings/FindRemainderOfLargeNumber.java) |
 | 416 | Partition Equal Subset Sum | Medium | Dynamic Programming / 0-1 Knapsack | 1D DP | [Java](./dynamic-programming/PartitionEqualSubsetSum.java) |
 | 2047 | Number of Valid Words in a Sentence | Easy | String | String Parsing + Validation | [Java](./strings/NumberOfValidWordsInASentence.java) |
 | 1 | Two Sum | Easy | Array / HashMap | One-Pass HashMap | [Java](./hashing/TwoSum.java) |
