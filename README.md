@@ -18,7 +18,7 @@ Daily practice of Data Structures and Algorithms problems solved in Java.
 | 219 | Contains Duplicate II | Easy | HashSet / Array | Fixed-Size Sliding Window | [Java](./sliding-window/ContainsDuplicateII.java) |
 | 2260 | Minimum Consecutive Cards to Pick Up | Medium | Hashing | Last Seen Index | [Java](./hashing/MinimumConsecutiveCardsToPickUp.java) |
 | 1128 | Number of Equivalent Domino Pairs  | Easy | Hashing | Normalized Pair + Frequency Counting | [Java](./hashing/NumberOfEquivalentDominoPairs.java) |
-| 229 | Majority Element II | Medium | Array | Boyer-Moore Voting Algorithm | [Java](./Arrays/Boyer-Moore-Voting-Algorithm/MajorityElementII.java) |
+| 229 | Majority Element II | Medium | Array | Boyer-Moore Voting Algorithm | [Java](./arrays/Boyer-Moore%20Voting%20Algorithm/MajorityElementII.java) |
 | 645 | Set Mismatch | Easy | Hashing / Math | Frequency Counting + Sum Difference | [Java](./hashing/SetMismatch.java) |
 | 594 | Longest Harmonious Subsequence | Easy | Hashing | Frequency Counting + Adjacent Key Lookup | [Java](./hashing/LongestHarmoniousSubsequence.java) |
 | 49 | Group Anagrams | Medium | HashMap / String / Sorting | Grouping by Canonical Form | [Java](./hashing/GroupAnagrams.java) |
@@ -87,7 +87,7 @@ Daily practice of Data Structures and Algorithms problems solved in Java.
 | 14 | Longest Common Prefix | Easy | String | Vertical Scanning | [Java](./strings/LongestCommonPrefix.java) |
 | 443 | String Compression | Medium | String / Two Pointers | In-place Read/Write Pointers | [Java](./strings/StringCompression.java) |
 | 287 | Find the Duplicate Number | Medium | Array / Hashing | Boolean Array (Visited Tracking) | [Java](./arrays/FindTheDuplicateNumber.java) |
-| 169 | Majority Element | Easy | Array | Boyer-Moore Voting Algorithm | [Java](./arrays/Boyer-Moore%20Voting%20Algorithm/MajorityElementII.java) |
+| 169 | Majority Element | Easy | Array | Boyer-Moore Voting Algorithm | [Java](./arrays/MajorityElement.java) |
 | 7 | Reverse Integer | Medium | Math | Digit Reversal + Long Overflow Check | [Java](./math/ReverseInteger.java) |
 | 202 | Happy Number | Easy | Math / HashSet | Cycle Detection Using HashSet | [Java](./math/HappyNumber.java) |
 | 258 | Add Digits | Easy | Math | Repeated Digit Sum | [Java](./math/AddDigits.java) |
