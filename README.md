@@ -87,7 +87,7 @@ Daily practice of Data Structures and Algorithms problems solved in Java.
 | 14 | Longest Common Prefix | Easy | String | Vertical Scanning | [Java](./strings/LongestCommonPrefix.java) |
 | 443 | String Compression | Medium | String / Two Pointers | In-place Read/Write Pointers | [Java](./strings/StringCompression.java) |
 | 287 | Find the Duplicate Number | Medium | Array / Hashing | Boolean Array (Visited Tracking) | [Java](./arrays/FindTheDuplicateNumber.java) |
-| 169 | Majority Element | Easy | Array | Boyer-Moore Voting Algorithm | [Java](./arrays/MajorityElement.java) |
+| 169 | Majority Element | Easy | Array | Boyer-Moore Voting Algorithm | [Java](./arrays/Boyer-Moore%20Voting%20Algorithm/MajorityElementII.java) |
 | 7 | Reverse Integer | Medium | Math | Digit Reversal + Long Overflow Check | [Java](./math/ReverseInteger.java) |
 | 202 | Happy Number | Easy | Math / HashSet | Cycle Detection Using HashSet | [Java](./math/HappyNumber.java) |
 | 258 | Add Digits | Easy | Math | Repeated Digit Sum | [Java](./math/AddDigits.java) |
