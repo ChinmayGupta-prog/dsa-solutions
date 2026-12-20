@@ -102,3 +102,4 @@ Daily practice of Data Structures and Algorithms problems solved in Java.
 | 643 | Maximum Average Subarray I | Easy | Array / Sliding Window | Fixed-Size Sliding Window | [Java](./sliding-window/MaximumAverageSubarrayI.java) |
 | 424 | Longest Repeating Character Replacement | Medium | String / Sliding Window | Variable Sliding Window + Max Frequency Count | [Java](./sliding-window/LongestRepeatingCharacterReplacement.java) |
 | 1004 | Max Consecutive Ones III | Medium | Array / Sliding Window | Variable Sliding Window + Zero Count | [Java](./sliding-window/MaxConsecutiveOnesIII.java) |
+| 904 | Fruit Into Baskets | Medium | Array / HashMap / Sliding Window | Variable Sliding Window + At Most 2 Distinct | [Java](./sliding-window/FruitIntoBaskets.java) |
