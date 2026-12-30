@@ -73,9 +73,9 @@ Daily practice of Data Structures and Algorithms problems solved in Java.
 | 438 | Find All Anagrams in a String | Medium | String | Sliding Window with HashMap | [Java](./strings/FindAllAnagramsInAString.java) |
 | 26 | Remove Duplicates from Sorted Array | Easy | Array / Two Pointers | Read/Write Pointers + In-place Deduplication | [Java](./arrays/RemoveDuplicatesFromSortedArray.java) |
 | 268 | Missing Number | Easy | Array / Bit Manipulation | XOR of Range and Array Elements | [Java](./arrays/MissingNumber.java) |
-| 53 | Maximum Subarray | Medium | Array / Dynamic Programming | Kadane's Algorithm | [Java](./MaximumSubarray.java) |
+| 53 | Maximum Subarray | Medium | Array / Dynamic Programming | Kadane's Algorithm | [Java](./arrays/MaximumSubarray.java) |
 | 9 | Palindrome Number | Easy | Math | Reverse Digits + Compare with Original | [Java](./math/PalindromeNumber.java) |
-| 242 | Valid Anagram | Easy | String | Character Frequency Array | [Java]./strings/ValidAnagram.java) |
+| 242 | Valid Anagram | Easy | String | Character Frequency Array | [Java](./strings/ValidAnagram.java) |
 | 387 | First Unique Character in a String | Easy | String | Character Frequency Array | [Java](./strings/FirstUniqueCharacterInAString.java) |
 | 20 | Valid Parentheses | Easy | Stack / String | Stack-based Bracket Matching | [Java](./stack/ValidParentheses.java) |
 | 232 | Implement Queue using Stacks | Easy | Stack / Queue | Two Stacks + Lazy Transfer | [Java](./stack/ImplementQueueUsingStacks.java) |
